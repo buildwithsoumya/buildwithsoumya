@@ -161,14 +161,15 @@ def button(des, label, primary=False):
 
 
 # ---------------------------------------------------------------- stack as a bill of materials
-STACK = [("Languages", [("python", "Python"), ("typescript", "TypeScript"), ("javascript", "JavaScript"),
-                        ("openjdk", "Java"), ("c", "C"), ("cplusplus", "C++"), ("r", "R")]),
-         ("Frontend", [("react", "React"), ("nextdotjs", "Next.js"), ("tailwindcss", "Tailwind"), ("vite", "Vite"),
-                       ("html5", "HTML"), ("css3", "CSS"), ("threedotjs", "Three.js")]),
-         ("Backend", [("nodedotjs", "Node.js"), ("express", "Express"), ("fastapi", "FastAPI"), ("mysql", "MySQL")]),
+STACK = [("Languages", [("openjdk", "Java"), ("python", "Python"), ("c", "C"), ("cplusplus", "C++"),
+                        ("javascript", "JavaScript")]),
+         ("Frontend", [("html5", "HTML"), ("css3", "CSS"), ("react", "React")]),
+         ("Backend", [("nodedotjs", "Node.js"), ("express", "Express"), ("fastapi", "FastAPI"), ("mysql", "MySQL"),
+                      ("mariadb", "MariaDB")]),
          ("AI / ML", [("pytorch", "PyTorch"), ("tensorflow", "TensorFlow"), ("scikitlearn", "scikit-learn"),
-                      ("opencv", "OpenCV")]),
-         ("Tools", [("git", "Git"), ("github", "GitHub"), ("linux", "Linux"), ("vercel", "Vercel"), ("arduino", "Arduino")])]
+                      ("opencv", "OpenCV"), ("numpy", "NumPy"), ("pandas", "Pandas")]),
+         ("Tools", [("git", "Git"), ("github", "GitHub"), ("linux", "Linux"), ("cloudflare", "Cloudflare"),
+                    ("docker", "Docker"), ("postman", "Postman")])]
 
 
 def stack(paths):
